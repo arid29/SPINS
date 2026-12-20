@@ -20,7 +20,7 @@ These results show that single-image human 3DGS can be learned without dense mul
 
 ## Acknowledgements
 
-We thank the authors of [LGM](https://github.com/3DTopia/LGM) for releasing their reconstruction code and the creators of [THuman2.0](https://github.com/ytrock/THuman2.0-Dataset) for making the dataset available.
+We thank the authors of [LGM](https://github.com/3DTopia/LGM) for releasing their code and checkpoints and the creators of [THuman2.0](https://github.com/ytrock/THuman2.0-Dataset) for making the dataset available.
 
 ## BibTeX
 
