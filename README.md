@@ -1,5 +1,7 @@
 # SPINS: Sparsely-Supervised Human Novel View Synthesis from a Single Image
 
+**Accepted at [WACV 2027](https://wacv.thecvf.com/Conferences/2027/AcceptedPapers).**
+
 ## Abstract
 
 Existing human novel view synthesis (NVS) methods typically rely on textured 3D scans, dense pose-aligned multiview images, or parametric body priors such as SMPL, making their training data costly to acquire and difficult to scale beyond controlled capture settings.
@@ -23,6 +25,12 @@ We thank the authors of [LGM](https://github.com/3DTopia/LGM) for releasing thei
 ## BibTeX
 
 ```bibtex
-@misc{spins,
+@inproceedings{dutta2027spins,
+  title     = {{SPINS}: Sparsely-Supervised Human Novel View Synthesis from a Single Image},
+  author    = {Dutta, Arindam and Zheng, Meng and Gao, Zhongpai and Planche, Benjamin and
+               Choudhuri, Anwesa and Chen, Terrence and Wu, Ziyan and Roy-Chowdhury, Amit K.},
+  booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},
+  year      = {2027},
+  note      = {Accepted}
 }
 ```
