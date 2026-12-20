@@ -15,3 +15,14 @@ These results show that single-image human 3DGS can be learned without dense mul
 ## Method
 
 ![SPINS generates canonical views, reconstructs a 3D human, renders offset views, and reconstructs again to match the original views.](assets/figures/SPINS_pipeline.png)
+
+## Acknowledgements
+
+We thank the authors of [LGM](https://github.com/3DTopia/LGM) for releasing their reconstruction code and the creators of [THuman2.0](https://github.com/ytrock/THuman2.0-Dataset) for making the dataset available.
+
+## BibTeX
+
+```bibtex
+@misc{spins,
+}
+```
